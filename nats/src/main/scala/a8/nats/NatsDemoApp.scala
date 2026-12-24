@@ -30,7 +30,6 @@ object NatsDemoApp {
 //    val options =
 //      new Options.Builder()
 //        .server("nats://10.101.0.80:4222")
-//        .userInfo("dev", "DELzF7NoDqkCXiJf4QHK")
 //        .build()
     val builder = new Options.Builder()
     builder.server(config.natsUrl)
